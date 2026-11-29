@@ -1,0 +1,56 @@
+AZFOOD RESTAURANT WEBSITE — PHP + MYSQL BACKEND
+================================================
+
+REQUIREMENTS
+- XAMPP (Apache + MySQL)
+- PHP 8.0+ with PDO MySQL extension
+- MySQL / MariaDB
+
+INSTALLATION (LOCALHOST)
+1. Extract this ZIP.
+2. Copy the `AzFood` folder into:
+   C:\xampp\htdocs\
+   The final path should be C:\xampp\htdocs\AzFood\
+3. Open XAMPP Control Panel and start Apache and MySQL.
+4. Open http://localhost/phpmyadmin
+5. Choose Import and select:
+   C:\xampp\htdocs\AzFood\database\sarab_restaurant.sql
+   then click Import/Go.
+6. Database name and connection settings are intentionally unchanged:
+   Database: sarab_restaurant
+   Configuration file: C:\xampp\htdocs\AzFood\config\database.php
+   Default XAMPP settings: host 127.0.0.1, user root, blank password.
+7. Open the website:
+   http://localhost/AzFood/
+8. Create your first admin account:
+   http://localhost/AzFood/admin/setup.php
+   Use a strong password (at least 10 characters). After setup, use:
+   http://localhost/AzFood/admin/login.php
+
+FEATURES
+- Customer orders with server-side product/price validation and transaction-safe order items
+- Shopping cart and checkout
+- Table reservation requests
+- Contact messages
+- Newsletter subscriptions (duplicate email safe)
+- Admin login using PHP password_hash/password_verify
+- Admin dashboard for orders, order details, reservations, messages and subscribers
+- Order/reservation/message statuses can be updated in dashboard
+- MySQL schema and starter menu/category data included
+
+DATABASE TABLES
+categories, menu_items, orders, order_items, reservations,
+contact_messages, newsletter_subscribers, admins
+
+IMPORTANT
+- The MySQL database name and SQL file name remain `sarab_restaurant` by request.
+- The demo menu items and prices are seeded in SQL and match the six menu cards.
+- The displayed contact email has been changed to hello@azfood.com as a brand placeholder. Replace it with your real email before publishing.
+- The payment gateway is not connected. Orders are saved as pending; the restaurant/admin confirms them manually.
+- No email is sent automatically; contact/reservation/order records appear in the admin dashboard.
+- Before public deployment, configure HTTPS, environment-based database credentials, CSRF protection, rate limiting, email delivery, backups and production error logging.
+
+GITHUB NOTES
+- Do not commit real database passwords, private keys, customer data, or production credentials.
+- `.gitignore` is included for common local/dependency files.
+- Keep `database/sarab_restaurant.sql` if you want a fresh developer setup to import the schema and sample menu data.

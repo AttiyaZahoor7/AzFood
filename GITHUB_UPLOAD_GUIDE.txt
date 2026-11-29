@@ -1,0 +1,32 @@
+GITHUB UPLOAD — AZFOOD
+======================
+
+1. Create a new GitHub repository named: AzFood
+2. Keep it Private until you have checked that no private information is included.
+3. Extract this ZIP. Open the AzFood folder.
+4. Upload the CONTENTS of the AzFood folder to the repository root (README.md, index.php, admin/, api/, config/, database/, css/, img/, js/, webfonts/, etc.).
+5. Commit the files. The README.md will appear on the repository home page.
+6. Do not upload database exports containing real customer records or any production passwords. The included SQL is the starter schema/sample data.
+
+If using Git on your computer, open Command Prompt inside the AzFood folder and run:
+
+  git init
+  git add .
+  git commit -m "Initial AzFood restaurant website project"
+  git branch -M main
+  git remote add origin https://github.com/YOUR-USERNAME/AzFood.git
+  git push -u origin main
+
+Replace YOUR-USERNAME with your GitHub username.
+
+LOCALHOST
+---------
+Folder: C:\xampp\htdocs\AzFood\
+Website: http://localhost/AzFood/
+Admin setup: http://localhost/AzFood/admin/setup.php
+Admin login: http://localhost/AzFood/admin/login.php
+
+DATABASE — INTENTIONALLY UNCHANGED
+----------------------------------
+Database: sarab_restaurant
+SQL file: database/sarab_restaurant.sql
